@@ -1,6 +1,8 @@
+> **Archived / superseded:** This TypeScript version is no longer maintained. Go to **[threevprime/threev-twitch-chatbot-rs](https://github.com/threevprime/threev-twitch-chatbot-rs)** for the active Rust rewrite.
+
 # Threev's chat bot
 
-A chat bot for twitch that has all sorts of commands and toggles. SQLite is used for storing user data.
+Old TS bot for Twitch with commands, redeems, auto-mod stuff, and SQLite user data.
 
 ## For anyone who wants to use this for themselves go to `/src/constants.ts`
 
@@ -34,4 +36,4 @@ A chat bot for twitch that has all sorts of commands and toggles. SQLite is used
 - [x] Separate in different functions
 - [x] Separate in different files
 - [x] Handle user data
-- [] Deploy
+- [ ] Deploy
